@@ -1,0 +1,47 @@
+class Theme:
+
+    BACKGROUND = (245, 245, 247)
+
+    PANEL = (255, 255, 255)
+
+    BORDER = (224, 224, 224)
+
+    TEXT = (29, 29, 31)
+
+    TEXT_SECONDARY = (122, 122, 122)
+
+    ACCENT = (0, 102, 204)
+
+    ACCENT_FOCUS = (0, 113, 227)
+
+    ACCENT_ON_DARK = (41, 151, 255)
+
+    SURFACE_DARK = (39, 39, 41)
+
+    SURFACE_DARK_2 = (42, 42, 44)
+
+    SURFACE_BLACK = (0, 0, 0)
+
+    SURFACE_PEARL = (250, 250, 252)
+
+    TEXT_ON_DARK = (255, 255, 255)
+
+    TEXT_MUTED_ON_DARK = (204, 204, 204)
+
+    DIVIDER_SOFT = (240, 240, 240)
+
+    SUCCESS = (0, 180, 100)
+
+    WARNING = (255, 149, 0)
+
+    ERROR = (255, 59, 48)
+
+    GHOST = (0, 102, 204)
+
+    BOARD_GRID = (68, 68, 72)
+
+    PILL_RADIUS = 9999
+
+    CARD_RADIUS = 18
+
+    UTILITY_RADIUS = 8
